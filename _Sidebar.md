@@ -1,6 +1,6 @@
 * [Home](https://github.com/maxlandon/wiregost/wiki)
 
-### Overview
+#### Overview
 * [**General Architecture**](https://github.com/maxlandon/wiregost/wiki/General-Architecture)
 * [**Code Structure**](https://github.com/maxlandon/wiregost/wiki/Code-Structure)
 
@@ -30,7 +30,7 @@
 #### Console
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Console-Config)
 * [**Getting Started**](https://github.com/maxlandon/wiregost/wiki/Console-Getting-Started)
-* [**Commands**]
+* **Commands**
     * [Core](https://github.com/maxlandon/wiregost/wiki/Core-Commands)
     * [Help](https://github.com/maxlandon/wiregost/wiki/Help-Commands)
     * [Users](https://github.com/maxlandon/wiregost/wiki/User-Commands)
@@ -47,7 +47,7 @@
 
 #### Implants
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Implant-Config)
-* [**Commands**]
+* **Commands**
     * [File System](https://github.com/maxlandon/wiregost/wiki/Filesystem-Commands)
     * [Info](https://github.com/maxlandon/wiregost/wiki/Info-Commands)
     * [Priv](https://github.com/maxlandon/wiregost/wiki/Priv-Commands)
@@ -69,6 +69,6 @@
 #### Data Service
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Config)
 * [**Data Service as Systemd Unit**](https://github.com/maxlandon/wiregost/wiki/Data-Service-As-Systemd)
-* [**Commands**]
+* **Commands**
     * [Workspace](https://github.com/maxlandon/wiregost/wiki/Workspace-Commands)
     * [Hosts](https://github.com/maxlandon/wiregost/wiki/Hosts-Commands)

@@ -8,19 +8,19 @@ and usage !
 * [**General Architecture**](https://github.com/maxlandon/wiregost/wiki/General-Architecture)
 * [**Code Structure**](https://github.com/maxlandon/wiregost/wiki/Code-Structure)
 
-#### Install
+### Install
 * [**Required/Optional Dependencies**](https://github.com/maxlandon/wiregost/wiki/Dependencies)
 * [**Compile from Source**](https://github.com/maxlandon/wiregost/wiki/Compile-From-Source)
 * [**Binary Installs**](https://github.com/maxlandon/wiregost/wiki/Binary-Installs)
 * [**Environment Variables**](https://github.com/maxlandon/wiregost/wiki/Environment-Variables)
 
-#### Configuration
+### Configuration
 * [**Console**](https://github.com/maxlandon/wiregost/wiki/Console-Config)
 * [**Server**](https://github.com/maxlandon/wiregost/wiki/Server-Config)
 * [**Implants**](https://github.com/maxlandon/wiregost/wiki/Implant-Config)
 * [**Data Service**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Config)
 
-#### C2 Server
+### C2 Server
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Server-Config)
 * [**Getting Started**](https://github.com/maxlandon/wiregost/wiki/Server-Getting-Started)
 * [**Transport Encryption**](https://github.com/maxlandon/wiregost/wiki/Transport-Encryption)
@@ -31,10 +31,10 @@ and usage !
 * [**Troubleshooting**](https://github.com/maxlandon/wiregost/wiki/Server-Troubleshooting)
 * [**Server as Systemd Unit**](https://github.com/maxlandon/wiregost/wiki/Server-As-Systemd)
 
-#### Console
+### Console
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Console-Config)
 * [**Getting Started**](https://github.com/maxlandon/wiregost/wiki/Console-Getting-Started)
-* [**Commands**]
+* **Commands**
     * [Core](https://github.com/maxlandon/wiregost/wiki/Core-Commands)
     * [Help](https://github.com/maxlandon/wiregost/wiki/Help-Commands)
     * [Users](https://github.com/maxlandon/wiregost/wiki/User-Commands)
@@ -49,9 +49,9 @@ and usage !
     * [Sessions](https://github.com/maxlandon/wiregost/wiki/Session-Commands)
 * [**Troubleshooting**](https://github.com/maxlandon/wiregost/wiki/Console-Troubleshooting)
 
-#### Implants
+### Implants
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Implant-Config)
-* [**Commands**]
+* **Commands**
     * [File System](https://github.com/maxlandon/wiregost/wiki/Filesystem-Commands)
     * [Info](https://github.com/maxlandon/wiregost/wiki/Info-Commands)
     * [Priv](https://github.com/maxlandon/wiregost/wiki/Priv-Commands)
@@ -60,19 +60,24 @@ and usage !
     * [Shell](https://github.com/maxlandon/wiregost/wiki/Shell-Command)
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Post-Modules)
 
-#### Modules
+### Modules
+* [**Using Modules**](https://github.com/maxlandon/wiregost/wiki/Module-Commands)
 * [**Payload Modules**](https://github.com/maxlandon/wiregost/wiki/Payload-Modules)
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Post-Modules)
 * [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Auxiliary-Modules)
 
-#### Writing Modules
+### Writing Modules
+* [**Modules Overview**](https://github.com/maxlandon/wiregost/wiki/Modules-Overview)
 * [**Payload Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Payload-Modules)
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Post-Modules)
 * [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Auxiliary-Modules)
 
-#### Data Service
+### Data Service
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Config)
 * [**Data Service as Systemd Unit**](https://github.com/maxlandon/wiregost/wiki/Data-Service-As-Systemd)
-* [**Commands**]
+* **Commands**
     * [Workspace](https://github.com/maxlandon/wiregost/wiki/Workspace-Commands)
     * [Hosts](https://github.com/maxlandon/wiregost/wiki/Hosts-Commands)
+
+### Auto Completion
+* [**Console Auto-completions**](https://github.com/maxlandon/wiregost/wiki/Completion)
