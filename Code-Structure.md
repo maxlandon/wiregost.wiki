@@ -12,13 +12,14 @@ At the higher level, the code structure of Wiregost is the following:
 For a complete readability of the codebase and an easy browsing of it, all of the above
 directories, as well as most of their subpackages, include a README explaining their
 roles and their respective contents.
-
-Example for the client console `commands` package
 ----
+
+*Example for the client console `commands` package*
 ![README](./.pics/codebase-readmes.png)
 
 
 ### Complete Code Structure
+----
 
 #### Client
 * `assets/`                 - Static asset files and management code (ex: client config)
@@ -54,6 +55,26 @@ Example for the client console `commands` package
 * `users /`         - Contains server-side code for managing Wiregost users 
 * `website/`        - Static content that can be hosted on HTTP(S) C2 domains
 
+#### Ghost Implants
+* `constants/`      - Various shared constant values 
+* `evasion/`        - Evasion code 
+* `handlers/`       - Code for handling C2 requests and tunnels 
+* `limits/`         - Code for managing/observing imposed limits on implant (hostname, username, datetime) 
+* `priv/`           - Code for managing privileges, mostly Windows-related now. 
+* `procdump/`       - Code for process dumping 
+* `proxy/`          - Code to detect/use/set proxies on the target 
+* `ps/`             - Manage/view target processes 
+* `shell/`          - Code for getting/using system shells on target 
+* `syscalls/`       - Library for using Windows syscalls 
+* `taskrunner/`     - Code for process injection/migration 
+* `transports/`     - Wires the implant to the C2 server 
+* `version/`        - Implant version 
+* `winhttp/`        - Code for using Windows HTTP APIs (used by proxy package) 
+* `dllmain.c`       - Code used by implants compiled as shared libraries 
+* `ddlmain.h`       - Headers for implants as shared libraries 
+* `dllmain.go`      - (Secondary) Entrypoint for implants as shared libraries 
+* `ghost.go`        - Entrypoint for all implants 
+
 #### Modules
 * `exploit`         - All exploits 
 * `payload`         - Stubs to Wiregost implant generation code, and listener spawning
@@ -61,6 +82,8 @@ Example for the client console `commands` package
 * `auxiliary`       - All modules that do not trigger any vulnerability (scanners, proxies, etc...)
 
 #### Protobuf
+* `client/`    - Generally refered as `clientpb` in the code, these messages/stubs should only be send from client to server, or conversely.
+* `ghost/`     - Referred as `ghostpb` in the `/server/` code, or `pb` in the `/ghost/` code, these messages/stubs may be sent from client to the server, or from server to agents and vice versa.
 
 #### Data Service
 * `models/`             - All entities that need persistence in Wiregost, and their DB methods.
