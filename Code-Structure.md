@@ -12,16 +12,18 @@ At the higher level, the code structure of Wiregost is the following:
 For a complete readability of the codebase and an easy browsing of it, all of the above
 directories, as well as most of their subpackages, include a README explaining their
 roles and their respective contents.
+
 ----
 
 *Example for the client console `commands` package*
 ![README](./.pics/codebase-readmes.png)
 
 
-### Complete Code Structure
+----
+## Complete Code Structure
 ----
 
-#### Client
+### Client
 * `assets/`                 - Static asset files and management code (ex: client config)
 * `commands/`               - Command implementations
 * `completers/`             - Root and Command-specific completers
@@ -36,7 +38,7 @@ roles and their respective contents.
 * `version/`                - Version information
 * `wiregost-console.go`     - Entrypoint
 
-#### Server
+### Server
 * `assets/`         - Static assets embedded in the server binary, and their associated methods
 * `c2/`             - The server-side command and control implementation
 * `certs/`          - X509 certificate generation and management code
@@ -55,7 +57,7 @@ roles and their respective contents.
 * `users /`         - Contains server-side code for managing Wiregost users 
 * `website/`        - Static content that can be hosted on HTTP(S) C2 domains
 
-#### Ghost Implants
+### Ghost Implants
 * `constants/`      - Various shared constant values 
 * `evasion/`        - Evasion code 
 * `handlers/`       - Code for handling C2 requests and tunnels 
@@ -75,17 +77,17 @@ roles and their respective contents.
 * `dllmain.go`      - (Secondary) Entrypoint for implants as shared libraries 
 * `ghost.go`        - Entrypoint for all implants 
 
-#### Modules
+### Modules
 * `exploit`         - All exploits 
 * `payload`         - Stubs to Wiregost implant generation code, and listener spawning
 * `post`            - All modules that can be run on a Ghost agent (privesc, recon, persistence, etc...)
 * `auxiliary`       - All modules that do not trigger any vulnerability (scanners, proxies, etc...)
 
-#### Protobuf
+### Protobuf
 * `client/`    - Generally refered as `clientpb` in the code, these messages/stubs should only be send from client to server, or conversely.
 * `ghost/`     - Referred as `ghostpb` in the `/server/` code, or `pb` in the `/ghost/` code, these messages/stubs may be sent from client to the server, or from server to agents and vice versa.
 
-#### Data Service
+### Data Service
 * `models/`             - All entities that need persistence in Wiregost, and their DB methods.
 * `remote/`             - Methods used by client to make requests to data service
 * `handlers/`           - Server handlers, calling models and their methods.
