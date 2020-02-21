@@ -57,11 +57,13 @@
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Post-Modules)
 
 #### Modules
+* [**Using Modules**](https://github.com/maxlandon/wiregost/wiki/Module-Commands)
 * [**Payload Modules**](https://github.com/maxlandon/wiregost/wiki/Payload-Modules)
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Post-Modules)
 * [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Auxiliary-Modules)
 
 #### Writing Modules
+* [**Modules Overview**](https://github.com/maxlandon/wiregost/wiki/Modules-Overview)
 * [**Payload Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Payload-Modules)
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Post-Modules)
 * [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Auxiliary-Modules)
