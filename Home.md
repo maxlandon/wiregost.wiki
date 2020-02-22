@@ -77,6 +77,10 @@ and usage !
 ### Writing Modules
 * [**Modules Overview**](https://github.com/maxlandon/wiregost/wiki/Modules-Overview)
 * [**Payload Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Payload-Modules)
+    * [MTLS](https://github.com/maxlandon/wiregost/wiki/MTLS-Payloads)
+    * [HTTP(S)](https://github.com/maxlandon/wiregost/wiki/HTTPS-Payloads)
+    * [DNS](https://github.com/maxlandon/wiregost/wiki/DNS-Payloads)
+    * [Multi-protocol](https://github.com/maxlandon/wiregost/wiki/Multi-Protocol-Payloads)
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Post-Modules)
 * [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Auxiliary-Modules)
 

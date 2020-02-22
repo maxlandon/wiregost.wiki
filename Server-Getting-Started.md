@@ -29,4 +29,4 @@ The first time the C2 Server is ran, it will automatically:
 Then, you are able to launch the client console, which will automatically connect to this C2 Server.
 
 
-**NOTE**: *This process is independant of the way the C2 is started, wether from Console or as a Systemd unit. So you can "get started" by using the Systemd unit file as well.*
+**NOTE**: *This process is independant of the way the C2 is started, whether from Console or as a Systemd unit. So you can "get started" by using the Systemd unit file as well.*
