@@ -38,7 +38,8 @@ Server = https://martchus.no-ip.biz/repo/arch/$repo/os/$arch
 [ownstuff]
 SigLevel = Optional TrustAll
 Server = https://ftp.f3l.de/~martchus/$repo/os/$arch
-Server = https://martchus.no-ip.biz/repo/arch/$repo/os/$arch```
+Server = https://martchus.no-ip.biz/repo/arch/$repo/os/$arch
+```
 
 * Then run ```sudo pacman -Syu``` to update the system
 * Then run 
