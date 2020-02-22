@@ -89,4 +89,5 @@ You should be good to go with MinGW at this point.
 ### Metasploit Setup
 
 Wiregost expects Metasploit to be Version 5 or later !!
-It is recommended to use the [nightly framework installers](https://github.com/rapid7/metasploit-framework/wiki/Nightly-Installers), but installing from source should also work fine.
+It is recommended to use the [nightly framework installers](https://github.com/rapid7/metasploit-framework/wiki/Nightly-Installers), 
+but installing from source should also work fine.
