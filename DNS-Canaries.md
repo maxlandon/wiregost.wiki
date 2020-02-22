@@ -3,7 +3,7 @@ DNS Canaries are unique per-binary domains that are optionally inserted during t
 used by the implant code and are deliberately _not obfuscated_ so that they show up if someone runs `strings` on the implant. If these domains 
 are ever resolved (and you have a `dns` listener running) you'll get an alert telling which specific file was discovered by the blue team.
 
-
+- To setup DNS domains, check [DNS C2](https://github.com/maxlandon/wiregost/wiki/DNS-C2)
 - To manage DNS Canaries, check [Canaries](https://github.com/maxlandon/wiregost/wiki/Canaries-Commands)
 - To use/set DNS Canaries, check [Payload Modules](https://github.com/maxlandon/wiregost/wiki/Payload-Modules)
 
