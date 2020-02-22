@@ -60,7 +60,8 @@ To install them:
 
 * Add these lines to `/etc/pacman.conf` (mirror list):
 
-```[ownstuff-testing]
+```
+[ownstuff-testing]
 SigLevel = Optional TrustAll
 Server = https://ftp.f3l.de/~martchus/$repo/os/$arch
 Server = https://martchus.no-ip.biz/repo/arch/$repo/os/$arch
