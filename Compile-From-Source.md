@@ -1,6 +1,6 @@
 
 Assuming you have done everything in 
-[Required Dependencies (Compile From Source)](https://github.com/maxlandon/wiregost/docs/Dependencies):
+[Required Dependencies (Compile From Source)](https://github.com/maxlandon/wiregost/wiki/Dependencies):
 
 #### Build the thin server (for development)
 
@@ -20,7 +20,7 @@ $ make static-windows
 #### Windows Builds
 
 As previously said in 
-[Required Dependencies (Compile From Source)](https://github.com/maxlandon/wiregost/docs/Dependencies):
+[Required Dependencies (Compile From Source)](https://github.com/maxlandon/wiregost/wiki/Dependencies):
 
 
 If all you have is a Windows machine, the easiest way to build Sliver is using 
