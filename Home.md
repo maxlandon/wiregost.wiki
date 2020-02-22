@@ -83,6 +83,7 @@ and usage !
 ----
 ### Data Service
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Config)
+* [**Usage**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Usage)
 * [**Data Service as Systemd Unit**](https://github.com/maxlandon/wiregost/wiki/Data-Service-As-Systemd)
 * **Commands**
     * [Workspace](https://github.com/maxlandon/wiregost/wiki/Workspace-Commands)
