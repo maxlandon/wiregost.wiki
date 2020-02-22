@@ -9,17 +9,17 @@ The content of the file includes a small documentation for setting items: part o
 
 The console has several elements that can be configured:
 
-#### Input mode
-    - Emacs mode: Classic input mode.
-    - Vim mode: The input line will change with a [I] for Insert Mode, or [N] for Normal Mode. Pretty much all keystrokes are available, although there is no Visual Mode
-    - (You can also change the mode from within the console (not persistent) with `mode vim|emacs`.)
+#### Input mode:
+* Emacs mode: Classic input mode.
+* Vim mode: The input line will change with a [I] for Insert Mode, or [N] for Normal Mode. Pretty much all keystrokes are available, although there is no Visual Mode
+* (You can also change the mode from within the console (not persistent) with `mode vim|emacs`.)
 
 #### History File:
-    - By default located at `~/.wiregost-client/.history`
+* By default located at `~/.wiregost-client/.history`
 
 #### Prompt:
-    - Many elements can be used for customizing the prompt, all of them being listed in the configuration file.
-    - There is also a list of colors that can used, also in the file.
+* Many elements can be used for customizing the prompt, all of them being listed in the configuration file.
+* There is also a list of colors that can used, also in the file.
 
 
 No matter which input mode and prompt string is used, the prompt will always be a two-line prompt.
