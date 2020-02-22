@@ -6,8 +6,38 @@ includes both MinGW and Metasploit. If you plan to run the server using Docker
 you'll need to forward the appropriate TCP ports (e.g. 80, 443, 31337) yourself.
 
 ----
+### Required Dependencies (Compile from Source)
 
-### Using the binaries & Compiled from Source
+You'll want to compile from a MacOS or Linux machine, compiling from native Windows 
+in theory should work but none of the scripts are designed to run on Windows (you 
+can compile the Windows binaries from MacOS or Linux). If you only have a Windows 
+machine see "Windows Builds" below.
+
+* Clone the project into `$GOPATH/src/github.com/maxlandon/wiregost`
+
+* Go v1.13 or later
+* `make`, `sed`, `tar`, `wget`, `zip` commands
+* [Protobuf 3.7 or later](https://github.com/golang/protobuf). You need both `protoc` and `protoc-gen-go`
+  * [protoc](https://github.com/protocolbuffers/protobuf/releases)
+  * `go get -u github.com/golang/protobuf/protoc-gen-go`
+* packr (v1) `go get -u github.com/gobuffalo/packr/packr`
+
+__NOTE:__ Note that you need `$GOPATH/bin` (i.e. `packr`, `protoc-gen-go`) on your `$PATH` as well as `protoc`
+
+---
+### Windows Builds
+
+If all you have is a Windows machine, the easiest way to build Sliver is using 
+[WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) and 
+following the Linux instructions above. However, the `sliver-server` 
+cannot be run directly under WSL (database limitations), so you'll want 
+to use WSL to cross-compile a native Windows binary `make static-windows` 
+and copy it to your Windows file system (i.e. `/mnt/c/Users/foo/Desktop`) 
+and run it using a terminal that supports ANSI sequences such as the 
+[Windows Terminal](https://github.com/microsoft/terminal).
+
+---
+### Strongly Recommended Optional Dependencies 
 
 Wiregost has two optional dependencies for *optional* features, MinGW and Metasploit.
 * To enable shellcode/staged payloads, as well as many Windows functionality in implants,
