@@ -16,19 +16,20 @@ you will need to install MinGW.
 Metasploit installed.
 
 ---
-#### MinGW Setup
+### MinGW Setup
 
-##### Debian/Ubuntu:
+#### Debian/Ubuntu:
 ```
 apt-get install mingw-w64 binutils-mingw-w64 g++-lingw-w64
 ```
 
-##### Arch Linux:
+#### Arch Linux:
 The install in Arch is a bit longer, as no MinGW binaries are available in the core repositories.
 Many MinGW tools and dependencies are maintained by Martchus in his user repository `ownstuff`.
 To install them:
 
 * Add these lines to `/etc/pacman.conf` (mirror list):
+
         ```
         [ownstuff-testing]
         SigLevel = Optional TrustAll
@@ -49,13 +50,13 @@ To install them:
 
 You should be good to go with MinGW at this point.
 
-##### MacOS:
+#### MacOS:
 
 ```brew install mingw-w64```
 
 ---
 
-#### Metasploit Setup
+### Metasploit Setup
 
 Wiregost expects Metasploit to be Version 5 or later !!
 It is recommended to use the [nightly framework installers](https://github.com/rapid7/metasploit-framework/wiki/Nightly-Installers), but installing from source should also work fine.
