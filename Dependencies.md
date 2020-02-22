@@ -6,7 +6,7 @@ includes both MinGW and Metasploit. If you plan to run the server using Docker
 you'll need to forward the appropriate TCP ports (e.g. 80, 443, 31337) yourself.
 
 ----
-### Required Dependencies (Compile from Source)
+## Required Dependencies (Compile from Source)
 
 You'll want to compile from a MacOS or Linux machine, compiling from native Windows 
 in theory should work but none of the scripts are designed to run on Windows (you 
@@ -22,9 +22,9 @@ machine see "Windows Builds" below.
   * `go get -u github.com/golang/protobuf/protoc-gen-go`
 * packr (v1) `go get -u github.com/gobuffalo/packr/packr`
 
+
 __NOTE:__ Note that you need `$GOPATH/bin` (i.e. `packr`, `protoc-gen-go`) on your `$PATH` as well as `protoc`
 
----
 ### Windows Builds
 
 If all you have is a Windows machine, the easiest way to build Sliver is using 
@@ -37,7 +37,7 @@ and run it using a terminal that supports ANSI sequences such as the
 [Windows Terminal](https://github.com/microsoft/terminal).
 
 ---
-### Strongly Recommended Optional Dependencies 
+## Strongly Recommended Optional Dependencies 
 
 Wiregost has two optional dependencies for *optional* features, MinGW and Metasploit.
 * To enable shellcode/staged payloads, as well as many Windows functionality in implants,
