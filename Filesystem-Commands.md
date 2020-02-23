@@ -21,6 +21,10 @@ Then, we go back to previous directory and download another implant that has bee
 
 ![agent-download](./.pics/agent-download.png)
 
+By the way, we can display files:
+
+![agent-cat](./.pics/agent-cat.png)
+
 We don't forget to remove the directory we created (not very opsec to leave the Makefile on-site)
 
 ![agent-rm](./.pics/agent-rm.png)
