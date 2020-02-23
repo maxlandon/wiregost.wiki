@@ -11,7 +11,8 @@ When typing `help` in the console, you will get:
 Each of these categories can be either a set of commands, or a command and its set of subcommands & arguments.
 By typing `help category`, you will get the complete help for a category.
 
-A few examples:
+---
+## A few examples:
 
 Core Commands:
 ![Core-Help](./.pics/core-help.png)

@@ -17,4 +17,4 @@ The final configuration should look like for the domain `lil-peep.rip`:
 
 __IMPORTANT:__ Remember to disable Cloudflare's "cloud" when configuring these records, and to adjust the TTLs.
 
-This setup will make you able to use [DNS Canaries](https://github.com/maxlandon/wiregost/wiki/Canaries), or [DNS Implants](https://github.com/maxlandon/wiregost/wiki/DNS-Payloads)
+This setup will make you able to use [DNS Canaries](https://github.com/maxlandon/wiregost/wiki/DNS-Canaries), or [DNS Implants](https://github.com/maxlandon/wiregost/wiki/DNS-Payloads)
