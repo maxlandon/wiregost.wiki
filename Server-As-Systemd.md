@@ -5,7 +5,7 @@ The Unit file for the C2 server is at the root of the repo (if you cloned it) as
 
 ### Setting up the Unit
 
-The content is the following:
+The content is the following (that you can just copy/paste of course):
 
 ```
 [Unit]
@@ -58,5 +58,4 @@ systemctl enable wiregost.service
 You can check logs from Wiregost by using the following command:
 ```
 journalctl -f -u wiregost-data.service 
-
 ```
