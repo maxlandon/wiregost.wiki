@@ -9,7 +9,7 @@ We execute the implant on the target system, and the shell receives a notificati
 
 ![Sessions-New](./.pics/sessions-new.png)
 
-We can now list sessions, and see the new session that registered previously:
+We can now list sessions, and see the new session that registered previously (*notice the prompt now showing (1) session connected*):
 
 ![Sessions-List](./.pics/sessions-list.png)
 
@@ -25,6 +25,7 @@ Some things happen here:
     - The combination User@Host of the target.
     - Directly tied to it, the Current Working Directory of the implant.
     - The workspace tied to the Implant (the current workspace if no workspace is tied to it)
+* A new menu context exists, and commands available to the shell are now only implant-specific.
 
 We also print more information, in the above picture, and we can see things like precise OS version, 
 UserID, GroupID, ProcessID, MTLS host:port combination, etc...
