@@ -11,7 +11,7 @@ You can list modules on the stack:
 
 ![Stack-Show](./.pics/stack-show.png)
 
-You can pop either the current of any of the modules on the stack:
+You can pop either: the current module (see here), or any of the modules on the stack (see Completions):
 
 ![Stack-Pop](./.pics/stack-pop.png)
 
