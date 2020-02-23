@@ -2,16 +2,26 @@ As explained in other parts of the Documentation, a workspace, in WireGost, has 
 in saving and processing state for client. This state includes a Module Stack (specific to each workspace,
 for each client), the set of entities (hosts, creds, services, etc) that will be available to requests, etc...
 
-The commands and parameters available for workspace management are the following:
+Implants can also be registered to a specific workspace: you can still interact with them from any workspace,
+but all of their actions/registrations/etc... will happen in the context of their workspace.
 
-#### Commands
+To list workspaces:
 
-* `workspace.show`                          _Show all workspaces_
-* `workspace.switch (name)`                 _Switch to workspace_
-* `workspace.delete (name)`                 _Delete workspace_
+![Workspace-List](./.pics/workspace-list.png)
 
-#### Parameters
+You can see that each workspace has a bit of information. However, for now, the `boudary` and `limit-to-network` are purely "decorative",
+they have not been implemented in any way.
 
-* `workspace.{options} set value`           _Set workspace options_
+To add a workspace:
 
+![Workspace-Add](./.pics/workspace-add.png)
 
+To update a workspace's description (all fields are auto-completed, as well as workspace names when needed: here with the `name=` field):
+
+![Workspace-Update](./.pics/workspace-update.png)
+
+Then, you can switch to another workspace with:
+
+![Workspace-Switch](./.pics/workspace-switch.png)
+
+When switching to a another workspace, your available module stack will obviously be different, and some other things.
