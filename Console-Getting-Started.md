@@ -12,3 +12,11 @@ Where:
 * `@localhost` is the address of the server
 * `in default` is the default workspace. (See [workspaces](https://github.com/maxlandon/wiregost/wiki/Workspace-Commands))
 * `(0,0)` is, respectively, the number of jobs running and the number of sessions (connected implants).
+
+
+#### Behind the Scenes
+
+When launching the console for the first time, the latter has created a `~/.wiregost-client/console.yaml` file.
+You can now go to [Console Config](https://github.com/maxlandon/wiregost/wiki/Workspace-Commands) and set it up as you wish !
+
+It has also created a `console.log` and a `.history` (default) file for respectively storing console logs and commands history.

@@ -26,7 +26,7 @@ The first time the C2 Server is ran, it will automatically:
 * Move the default user config to `~/.wiregost-client/configs/`
 
 
-Then, you are able to launch the client console, which will automatically connect to this C2 Server.
+Then, you are able to launch the [client console](https://github.com/maxlandon/wiregost/wiki/Console-Getting-Started), which will automatically connect to this C2 Server.
 
 
 **NOTE**: *This process is independant of the way the C2 is started, whether from Console or as a Systemd unit. So you can "get started" by using the Systemd unit file as well.*
