@@ -46,6 +46,7 @@
 #### Implants
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Implant-Config)
 * **Commands**
+    * [Help](https://github.com/maxlandon/wiregost/wiki/Agent-Help)
     * [File System](https://github.com/maxlandon/wiregost/wiki/Filesystem-Commands)
     * [Info](https://github.com/maxlandon/wiregost/wiki/Info-Commands)
     * [Priv](https://github.com/maxlandon/wiregost/wiki/Priv-Commands)

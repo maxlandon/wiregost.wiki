@@ -2,10 +2,10 @@
 Some core commands are available to client console:
 
 ----
-#### Input mode
+### Input mode
 
 Two input modes are available in the console: Vim or Emacs.
-Here is how you can see how to change the input modes, and what are the effects on the prompt:
+Here you can see how to change the input modes, and what are the effects on the prompt:
 
 ![Input-Mode](./.pics/input-mode.png)
 
@@ -13,7 +13,7 @@ You will notice that the input line, in Vim mode, indicates `[I]`, for Insert Mo
 This indicator disappears when the shell is in Emacs mode
 
 ----
-#### Shell usage
+### Shell usage
 
 The `!` command allows you to use your shell transparently through the Wiregost console:
 
@@ -21,7 +21,7 @@ The `!` command allows you to use your shell transparently through the Wiregost 
 
 
 ----
-#### Current directory
+### Current directory
 
 The shell command does not allow you to change the current working directory *as seen by the console*.
 For doing this:
@@ -30,7 +30,7 @@ For doing this:
 
 
 ----
-#### Resource files
+### Resource files
 
 Resource files are the equivalent of Metasploit's resource.rc files, which are list of commands that are executed sequentially when the resource
 file is loaded in the console. These files are in the `resource/` directory. 

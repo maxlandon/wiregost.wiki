@@ -17,13 +17,6 @@ and usage !
 * [**Environment Variables**](https://github.com/maxlandon/wiregost/wiki/Environment-Variables)
 
 ----
-### Configuration
-* [**Console**](https://github.com/maxlandon/wiregost/wiki/Console-Config)
-* [**Server**](https://github.com/maxlandon/wiregost/wiki/Server-Config)
-* [**Implants**](https://github.com/maxlandon/wiregost/wiki/Implant-Config)
-* [**Data Service**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Config)
-
-----
 ### C2 Server
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Server-Config)
 * [**Getting Started**](https://github.com/maxlandon/wiregost/wiki/Server-Getting-Started)
@@ -58,6 +51,7 @@ and usage !
 ### Implants
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Implant-Config)
 * **Commands**
+    * [Help](https://github.com/maxlandon/wiregost/wiki/Agent-Help)
     * [File System](https://github.com/maxlandon/wiregost/wiki/Filesystem-Commands)
     * [Info](https://github.com/maxlandon/wiregost/wiki/Info-Commands)
     * [Priv](https://github.com/maxlandon/wiregost/wiki/Priv-Commands)
@@ -92,6 +86,13 @@ and usage !
 * **Commands**
     * [Workspace](https://github.com/maxlandon/wiregost/wiki/Workspace-Commands)
     * [Hosts](https://github.com/maxlandon/wiregost/wiki/Hosts-Commands)
+
+----
+### Configuration
+* [**Console**](https://github.com/maxlandon/wiregost/wiki/Console-Config)
+* [**Server**](https://github.com/maxlandon/wiregost/wiki/Server-Config)
+* [**Implants**](https://github.com/maxlandon/wiregost/wiki/Implant-Config)
+* [**Data Service**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Config)
 
 ----
 ### Auto Completion
