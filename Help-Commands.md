@@ -9,7 +9,7 @@ When typing `help` in the console, you will get:
 
 
 Each of these categories can be either a set of commands, or a command and its set of subcommands & arguments.
-By typing `help category`, you will get the help the category help.
+By typing `help category`, you will get the complete help for a category.
 
 A few examples:
 
@@ -20,13 +20,14 @@ Server Commands:
 ![Server-Help](./.pics/server-help.png)
 
 Module Commands:
-![Module-Help](./.pics/module-help.png)
+![Help-Module](./.pics/help-module.png)
 
 Hosts Commands:
 ![Host-Help](./.pics/host-help.png)
 
 
 As you may have noticed, most of these categories helps come with some examples.
+Also, some commands (not categories) may have their own help. This is particularly true for implant commands
 
 **NOTE**: The help system when interacting with an implant is a bit different (less structured/refactored) and has
 a [separate documentation](https://github.com/maxlandon/wiregost/wiki/Agent-Help)
