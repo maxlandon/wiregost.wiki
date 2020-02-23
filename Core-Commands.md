@@ -1,13 +1,14 @@
 
-Core commands allow base use of the WireGost client.  
+Some core commands are available to client console:
 
-* `quit`                                 _Exit WireGost_                                     
-* `version`                              _Show WireGost version_
-* `resource.load (file.rc)`              _Load console resource file_                                
-* `resource.make (name.rc) (int)`        _Make resource with last (int) commands in history_ 
-* `mode (vi|emacs)`                      _Vim | Emacs navigation mode. Type `mode` for showing current mode_                             
-* `! (shell_command)`                    _Execute shell command within WireGost_                             
-* `config.show`                          _Show client-side configuration (directories, local config files, etc.)_                   
-* `history.show (lines)`                 _Show last (lines) commands in history_
+#### Input mode
 
+Two input modes are available in the console: Vim or Emacs
+Here is how you can change/show the input modes, and what are the effects on the prompt:
+![Input-Mode](./.pics/input-mode.png)
 
+#### Shell usage
+
+#### Current directory
+
+#### Resource files
