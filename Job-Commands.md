@@ -17,3 +17,5 @@ We will kill the listener by specifying its job ID (1).
 when the implant generation (job #2) will finish.*
 
 We can also notice the number of jobs as indicated by the prompt has changed.
+
+You can also kill all current jobs with `jobs kill-all`, however if you have implants being generated it is not wise to use this command.
