@@ -39,6 +39,7 @@
     * [Workspace](https://github.com/maxlandon/wiregost/wiki/Workspace-Commands)
     * [Stack](https://github.com/maxlandon/wiregost/wiki/Stack-Commands)
     * [Modules](https://github.com/maxlandon/wiregost/wiki/Module-Commands)
+    * [Ghosts (implants)](https://github.com/maxlandon/wiregost/wiki/Ghost-Commands)
     * [Sessions](https://github.com/maxlandon/wiregost/wiki/Session-Commands)
 * [**Troubleshooting**](https://github.com/maxlandon/wiregost/wiki/Console-Troubleshooting)
 
