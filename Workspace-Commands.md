@@ -24,4 +24,4 @@ Then, you can switch to another workspace with:
 
 ![Workspace-Switch](./.pics/workspace-switch.png)
 
-When switching to a another workspace, your available module stack will obviously be different, and some other things.
+When switching to a another workspace, your available module stack will obviously be different, and some other things. You can notice here that the module that was currently loaded in the `default` workspace is not loaded anymore.
