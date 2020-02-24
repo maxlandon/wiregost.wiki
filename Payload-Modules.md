@@ -41,7 +41,7 @@ Options, in payload modules, are separated in two categories:
 This way, you can quickly prepare an implant and his associated listener, and spawn/compile both in a short time.
 
 ---
-### Listener Options
+#### Listener Options
 
 Each payload modules targets either one specific C2 protocol, or multiple ones.
 Depending on the C2 protocol available, listener options may differ: HTTP(S)
@@ -49,7 +49,7 @@ listeners, for instance, will support website static content, Let's Encrypt opti
 The same goes for DNS listeners. Go check the documentation for specific payload modules to see these options.
 
 ---
-### Implant Options
+#### Implant Options
 
 Implant options will influence the implant compilation process.
 For instance:
@@ -62,12 +62,16 @@ will try to reach when being ran.
 
 Besides, and depending on the payload type, implant options will slightly vary. Refer to payload-specific documentation to know them.
 
+#### Canaries
+
+You can set Canary Domains with the option `Canaries`. When compiled, the Canaries will be saved and accessible with the
+`canaries` command.
+You can provide a comma-separated list of Canary domains as option.
 
 ---
 
 ## Implant Profiles
 
----
 ### Generating profiles
 
 As said in [Profiles](https://github.com/maxlandon/wiregost/wiki/Profile-Commands), profiles are saved implant configurations.
@@ -94,7 +98,7 @@ An example, in the continuity of the example above. Note that:
 
 ![DNS-Module](./.pics/dns-module.png)
 
-We then parse the MTLS profile made before:
+We then parse the MTLS profile made before (profile names are auto-completed):
 
 ![Parse-MTLS-Profile](./.pics/parse-mtls-profile.png)
 
@@ -107,8 +111,9 @@ You can now set the options specific to the DNS payload/implant, and generate it
 ---
 ## Generating the implant/payload
 
-With options set (only one required option is not set by default: Domains to callback, so generating with it being set will fail), you can
-now generate the implant. This is done by the C2 Server as a background job. The picture below shows you the 3-step process:
+With options set , you can now generate the implant. 
+(Only one required option is not set by default: Domains to callback, so generating with it not being set will fail). 
+This is done by the C2 Server as a background job. The picture below shows you the 3-step process:
 
 * Generating an obfuscated implant (sending the request to the C2 Server) with the `run` command
 * Seeing the compiler working as a background job (taking some minutes, because obfuscation is longer)
