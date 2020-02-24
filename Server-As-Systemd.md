@@ -57,5 +57,5 @@ systemctl enable wiregost.service
 
 You can check logs from Wiregost by using the following command:
 ```
-journalctl -f -u wiregost-data.service 
+journalctl -f -u wiregost.service 
 ```
