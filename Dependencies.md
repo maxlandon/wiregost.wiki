@@ -6,6 +6,41 @@ includes both MinGW and Metasploit. If you plan to run the server using Docker
 you'll need to forward the appropriate TCP ports (e.g. 80, 443, 31337) yourself.
 
 ----
+## Required Dependencies (All Install Modes)
+
+The only dependency required is `postresql`, needed by the Data Service.
+
+#### Debian/Ubuntu:
+```
+sudo apt-get install postgresql postgresql-contrib
+```
+
+#### Arch Linux:
+```
+sudo pacman -S postgresql
+```
+Create a new database cluster:
+```
+sudo -u postgres -i initdb --locale $LANG -E UTF8 -D /var/lib/postgres/data
+```
+Start PostgreSQL:
+```
+systemctl start postgresql.service
+```
+
+#### MacOS:
+```
+brew install postgres
+```
+Start PostgreSQL server:
+```
+pg_ctl -D /usr/local/var/postgres start
+```
+Create database:
+```
+initdb /usr/local/var/postgres
+```
+
 ## Required Dependencies (Compile from Source)
 
 You'll want to compile from a MacOS or Linux machine, compiling from native Windows 
