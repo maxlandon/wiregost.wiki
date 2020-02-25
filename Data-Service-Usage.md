@@ -27,7 +27,7 @@ Everything that follows applies to both methods.
 When running the Data Service for the first time, it will:
 * Create a subdirectory `data-service` in the `~/.wiregost` root directory (and this one if needed)
 * Create a default config file in this directory.
-* Create a default `wiregost_db` PostgreSQL database, a default `wiregost` user with password `wiregost`.
+* Create a `wiregost_db` PostgreSQL database, a `wiregost` user with password `wiregost`.
 * Create a Certificate/Key Pair in the `certs/` subdirectory. (Used for the HTTP Service)
 * Migrate all DB Schemas to this `wiregost_db` database. (Automatic migration at each startup).
 
@@ -39,5 +39,8 @@ Then, the service is listening on (default) port 8001, which you can change in t
 ---
 ### Logging
 
-With the command line, all DB transactions are logged to the screen.
-With Systemd, run `journalctl -f -u wiregost-data.service`
+If ran from the command line, all DB transactions are logged to the screen.
+With Systemd, run 
+```
+journalctl -f -u wiregost-data.service
+```

@@ -32,10 +32,10 @@ WantedBy=multi-user.target
 ```
 
 The following fields should be changed/set:
-* $USER: the user name you want to run Wiregost with
-* $GROUP: the group name you want to run Wiregost with
+* $USER: the user name you want to run the Data Service with
+* $GROUP: the group name you want to run the Data Service with
 * $PATH_TO_DATA_SERVICE_BINARY: The path to the Data Service executable
-* $PATH_TO_REPO: The path the Wiregost repo (if you cloned it), or wherever you want if you use either the [statically-compiled server](https://github.com/maxlandon/wiregost/wiki/Compile-From-Source)
+* $PATH_TO_REPO: The path the Wiregost repo (if you cloned it), or wherever you want if you use either the [statically-compiled Data Service](https://github.com/maxlandon/wiregost/wiki/Compile-From-Source)
 or one of the [binary releases](https://github.com/maxlandon/wiregost/wiki/Binary-Installs)
 
 
