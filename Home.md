@@ -17,9 +17,18 @@ and usage !
 * [**Environment Variables**](https://github.com/maxlandon/wiregost/wiki/Environment-Variables)
 
 ----
+### Data Service
+* [**Usage**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Usage)
+* [**Config**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Config)
+* [**Data Service as Systemd Unit**](https://github.com/maxlandon/wiregost/wiki/Data-Service-As-Systemd)
+* **Commands**
+    * [Workspace](https://github.com/maxlandon/wiregost/wiki/Workspace-Commands)
+    * [Hosts](https://github.com/maxlandon/wiregost/wiki/Hosts-Commands)
+
+----
 ### C2 Server
-* [**Config**](https://github.com/maxlandon/wiregost/wiki/Server-Config)
 * [**Getting Started**](https://github.com/maxlandon/wiregost/wiki/Server-Getting-Started)
+* [**Config**](https://github.com/maxlandon/wiregost/wiki/Server-Config)
 * [**Transport Encryption**](https://github.com/maxlandon/wiregost/wiki/Transport-Encryption)
 * [**HTTPS C2**](https://github.com/maxlandon/wiregost/wiki/HTTPS-C2)
 * [**DNS C2**](https://github.com/maxlandon/wiregost/wiki/DNS-C2)
@@ -30,8 +39,8 @@ and usage !
 
 ----
 ### Console
-* [**Config**](https://github.com/maxlandon/wiregost/wiki/Console-Config)
 * [**Getting Started**](https://github.com/maxlandon/wiregost/wiki/Console-Getting-Started)
+* [**Config**](https://github.com/maxlandon/wiregost/wiki/Console-Config)
 * **Commands**
     * [Core](https://github.com/maxlandon/wiregost/wiki/Core-Commands)
     * [Help](https://github.com/maxlandon/wiregost/wiki/Help-Commands)
@@ -78,15 +87,6 @@ and usage !
     * [Multi-protocol](https://github.com/maxlandon/wiregost/wiki/Multi-Protocol-Payloads)
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Post-Modules)
 * [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Auxiliary-Modules)
-
-----
-### Data Service
-* [**Config**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Config)
-* [**Usage**](https://github.com/maxlandon/wiregost/wiki/Data-Service-Usage)
-* [**Data Service as Systemd Unit**](https://github.com/maxlandon/wiregost/wiki/Data-Service-As-Systemd)
-* **Commands**
-    * [Workspace](https://github.com/maxlandon/wiregost/wiki/Workspace-Commands)
-    * [Hosts](https://github.com/maxlandon/wiregost/wiki/Hosts-Commands)
 
 ----
 ### Configuration
