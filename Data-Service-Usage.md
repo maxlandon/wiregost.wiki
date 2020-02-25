@@ -4,7 +4,7 @@
 The Data Service is the equivalent of Metasploit's Data Service: A HTTP service listening for requests, and transmitting them
 to a Database for processing.
 
-Requests add/delete/update entities such as 
+Requests made to the service will add/delete/update entities such as 
 * workspaces, 
 * hosts, 
 and soon... 
