@@ -9,7 +9,7 @@ The content is the following (that you can just copy/paste of course):
 ```
 [Unit]
 Description=Wiregost Data Service 
-ConditionPathExists=/home/para/.pentest/wiregost/data_service/data_service
+ConditionPathExists=$PATH_TO_DATA_SERVICE_BINARY
 After=network.target
 
 [Service]
@@ -53,7 +53,7 @@ or
 systemctl enable wiregost-data.service
 ```
 
-
+---
 ### Logging
 
 You can check logs from Wiregost by using the following command:
