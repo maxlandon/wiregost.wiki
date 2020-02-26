@@ -2,6 +2,8 @@
 Assuming you have done everything in 
 [Required Dependencies (Compile From Source)](https://github.com/maxlandon/wiregost/wiki/Dependencies):
 
+## C2 Server
+
 #### Build the thin server (for development)
 
 ```
@@ -12,9 +14,23 @@ $ make
 #### Statically build the server with all dependencies
 ```
 $ ./go-assets.sh
-$ make static-macos
-$ make static-linux
-$ make static-windows
+$ make static-server-macos
+$ make static-server-linux
+$ make static-server-windows
+```
+
+## Data Service
+```
+$ make data-service-macos
+$ make data-service--linux
+$ make data-service-windows
+```
+
+## Console
+```
+$ make console-macos
+$ make console--linux
+$ make console-windows
 ```
 
 #### Windows Builds
