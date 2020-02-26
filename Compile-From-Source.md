@@ -33,6 +33,9 @@ $ make console--linux
 $ make console-windows
 ```
 
+**NOTE**: *For some reason, running `make <server>` then `make <console>`, etc.. will erase the previously generated
+binary. So you should chain the make command like this: `make <server> <console> <data-service>`.*
+
 #### Windows Builds
 
 As previously said in 
