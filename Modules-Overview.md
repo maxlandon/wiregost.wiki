@@ -113,7 +113,6 @@ When the Module is loaded onto the stack, it calls his method `Init()` and parse
         "options": {
                 "Session": {"name": "Session", "value": "", "required": true, "flag": "", "description":"Implant session to run this module on"},
                 "TempDirectory": {"name": "TempDirectory", "value": "/tmp", "required": true, "flag": "", "description":"Directory in which to download the MimiPenguin script."}
-                
         }
 }
 ```
