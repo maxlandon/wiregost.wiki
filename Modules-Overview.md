@@ -21,20 +21,29 @@ type Module interface {
 }
 ```
 
-* `Init(int32) error`
+```go
+Init(int32) error
+```
 When a module is loaded onto a user's module stack, it inits itself by parsing its metadata file (`metadata.json`) and by
 registering the ModuleUserID (int32) to the module. This ModuleUserID is a unique number produced by each connected console.
 When a module produces events (we'll see events below), it specifies the ModuleUserID. When all consoles receive the event, only
 the console that ran the module will print the event.
 
-* `Run(string) (string, error)`
+```go
+Run(string) (string, error)
+```
 When the client console 'runs' the module, its sends its command to the module. Because payload modules have several commands for
 either spawning listeners or compiling implants, they make use of the `string` parameter for dispatching to the good function.
 While you module must thus have this `Run(command string) (result string, err error)` function, it is obliged to make use of this parameter
 We'll see below how to use the return values `string` and `error`, in conjunction with Module Events.
 
-* `SetOption(string, string)`
-When use set a module's option in the console, the server-side Module object uses this function to set the option to the given value.
 
-* `ToProtobuf() *pb.Module`
+```go
+SetOption(string, string)
+```
+When you set a module's option in the console, the server-side Module object uses this function to set the option to the given value.
+
+```go
+ToProtobuf() *pb.Module
+```
 When you load a module onto the stack and after it has inited itself, the Server will use this function to send the Module to the console.
