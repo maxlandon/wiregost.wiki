@@ -304,7 +304,7 @@ You need to:
 1) Add your package into the imports (try to use an alias).
 2) Add a line with the function `AddModule("type/path/to/your/module/directory", yourmodule.New())`. This will instantiate
 your module and register it to Wiregost.
-3) Recompile the C2 Server
+3) Recompile the C2 Server, and restart it.
 
 4) Start the console, and your module is now available in the console !
 
