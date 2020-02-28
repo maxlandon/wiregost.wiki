@@ -147,7 +147,6 @@ type Post struct {
 }
 
 // New - Instantiates a Post Module, loading its metadata
-// - Change the field "path/to/module/directory" by something like "linux/x64/credentials/moduleDirName"
 func New() *Post {
 	mod := &Post{&module.Module{}}
 	mod.Path = []string{"auxiliary", "path/to/module/directory"}
@@ -158,7 +157,7 @@ var modLog = log.ServerLogger("path/to/module/directory", "module")
 
 // [ Module Methods ] ------------------------------------------------------------------------//
 
-// Run - Module entrypoint. ** DO NOT ERASE **
+// Run - Module entrypoint.
 func (s *Post) Run(requestID int32, command string) (result string, err error) {
 
 	return "Module executed", nil
