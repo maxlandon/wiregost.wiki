@@ -106,7 +106,8 @@ When the Module is loaded onto the stack, it calls his method `Init()` and parse
         "lang": "bash",
         "privileged": true,
 
-    "description": "mimipenguin is a bash script used to find plaintext credentials in memory during post-exploitation. Must be run as root. It automates the dumping of memory and searches for Linux user credentials. The MimiPenguin script is downloaded from the C2 Server, executed and then deleted.",
+    "description": "mimipenguin is a bash script used to find plaintext credentials in memory during post-exploitation. Must be run as root. It automates the dumping of 
+    memory and searches for Linux user credentials. The MimiPenguin script is downloaded from the C2 Server, executed and then deleted.",
         "notes": "https://attack.mitre.org/wiki/Software/S0179",
 
         "options": {
@@ -118,3 +119,72 @@ When the Module is loaded onto the stack, it calls his method `Init()` and parse
 ```
 
 Therefore, you can add any number of options to your module, all of them will be usable.
+
+
+---
+## The Module type is inherited by all Modules
+
+The Module type presented above is inherited (in Go, embedded) by all Modules that you can use in Wiregost.
+Therefore, the Modules you can write will automatically implement the `Module` interface, and you won't have 
+to deal with
+`Init()`, `SetOption()` or `ToProtobuf()`.
+
+Below is an example of a Module template, that you can find (if you clone the repo) in the `modules/templates/` directory:
+
+```go
+package main
+
+import (
+	"github.com/maxlandon/wiregost/server/log"
+	"github.com/maxlandon/wiregost/server/module"
+)
+
+// [ Base Methods ] ------------------------------------------------------------------------//
+
+// Post - A Post Module (Change "Post")
+type Post struct {
+	*module.Module
+}
+
+// New - Instantiates a Post Module, loading its metadata
+// - Change the field "path/to/module/directory" by something like "linux/x64/credentials/moduleDirName"
+func New() *Post {
+	mod := &Post{&module.Module{}}
+	mod.Path = []string{"auxiliary", "path/to/module/directory"}
+	return mod
+}
+
+var modLog = log.ServerLogger("path/to/module/directory", "module")
+
+// [ Module Methods ] ------------------------------------------------------------------------//
+
+// Run - Module entrypoint. ** DO NOT ERASE **
+func (s *Post) Run(requestID int32, command string) (result string, err error) {
+
+	return "Module executed", nil
+}
+```
+
+We will explain in detail how to modify and use this template in order to write a module in the following pages, but for now,
+you should notice:
+
+```go
+type Post struct {
+	*module.Module
+}
+```
+
+When you write a module, you declare a new `type` instead of a variable, because it must declare the `Run()` function, which will be
+specific to this module. (In Go, you cannot declare type methods outside of the package where the type is declared).
+The `*module.Module` is the way, in Go, to make your Module to inherit the base Module's type properties and functions
+
+```go
+func New() *Post {
+	mod := &Post{&module.Module{}}
+	mod.Path = []string{"auxiliary", "path/to/module/directory"}
+	return mod
+}
+```
+
+This function instantiates the module, and embeds a `module.Module{}` base module type in it, so that it inherits its methods.
+It also specifies the path in which to find the metadata file, (this path will be overwritten when the module is inited)
