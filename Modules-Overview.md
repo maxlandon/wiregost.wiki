@@ -148,7 +148,7 @@ type Post struct {
 // New - Instantiates a Post Module, loading its metadata
 func New() *Post {
 	mod := &Post{&module.Module{}}
-	mod.Path = []string{"auxiliary", "path/to/module/directory"}
+	mod.Path = []string{"post", "path/to/module/directory"}
 	return mod
 }
 
@@ -179,7 +179,7 @@ The `*module.Module` is the way, in Go, to make your Module to inherit the base 
 ```go
 func New() *Post {
 	mod := &Post{&module.Module{}}
-	mod.Path = []string{"auxiliary", "path/to/module/directory"}
+	mod.Path = []string{"post", "path/to/module/directory"}
 	return mod
 }
 ```

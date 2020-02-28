@@ -20,7 +20,7 @@ The package directory contains several files and directories:
 * `src/`            - Any non-Go file needed by the module (scripts in any language)
 * `data/`           
 
-The fact the module is first and foremost a Go package, you can:
+Because the module is first and foremost a Go package, you can:
 * Delete the directories you don't need
 * Add as many directories you would need
 * Add as many Go files you need.
@@ -59,7 +59,7 @@ Wiregost will not find it.
 
 * `type`:           Indicates the type of module (post/payload/exploit/auxiliary)
 * `name`:           Name of the module
-* `path`:           An array of strings, starting with module type, giving the path to the module *package directory* (not the `module.go` file)
+* `path`:           An array of strings, starting with module type, giving the path to the module *package directory* (not the `module.go` file) (Case-sensitive)
 * `author`:         An array of strings giving the module's authors
 * `credits`:        An array of strings giving credits 
 * `platform`:       (IMPORTANT) The Operating System of the module's target. Will be checked against the Session, to ensure the module can be run.
@@ -69,6 +69,7 @@ Wiregost will not find it.
 * `description`:    A description for the module. 
 * `notes`:          Any additional notes/information/links useful for the module
 
+---
 * `options`:        Options are stored as a `map[string]*Option`. Most of the time, `string` is also the name of the option.
     - `name`        - Name of the option
     - `value`       - Default value for the option
@@ -82,6 +83,54 @@ Wiregost will not find it.
 
 ---
 ## 2) Module Template
+
+Once the module metadata file is filled, we can then modify the base Post template. Once done with these modifications, we will -almost- be able to use the module in the console.
+The module template is the following, and we will modify a few things in it:
+
+```go
+package main
+
+import (
+	"github.com/maxlandon/wiregost/server/log"
+	"github.com/maxlandon/wiregost/server/module"
+)
+
+// [ Base Methods ] ------------------------------------------------------------------------//
+
+// Post - A Post Module (Change "Post")
+type Post struct {
+	*module.Module
+}
+
+// New - Instantiates a Post Module, loading its metadata
+func New() *Post {
+	mod := &Post{&module.Module{}}
+	mod.Path = []string{"post", "path/to/module/directory"}
+	return mod
+}
+
+var modLog = log.ServerLogger("path/to/module/directory", "module")
+
+// [ Module Methods ] ------------------------------------------------------------------------//
+
+// Run - Module entrypoint.
+func (s *Post) Run(requestID int32, command string) (result string, err error) {
+
+	return "Module executed", nil
+}
+
+```
+
+* `package main`        - Replace `main` with name of you package (incidentally, the name of the package directory)
+* `type Post struct`    - Replace `Post` with the name you wish, preferably the same as the module name in the metadata file. Replace all occurences of `Post`
+                          with this name.
+* `mod.Path = []string{"post", "path/to/module/directory"}` - Keep the `"post"` and replace `"path/to/module/directory"` with the path to your module package.
+                                                             (the same as your module path in the metadata file)
+* `var modLog`          - Replace the path with the same module path, for optimal logging of the module.
+
+
+Once we are done with this, we can now implement the logic of the module. We will see the various functions/methods available for interacting with the implant's
+session, and for providing status to the console.
 
 
 ---
