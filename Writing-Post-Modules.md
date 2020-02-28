@@ -156,12 +156,12 @@ import (
 
 // [ Base Methods ] ------------------------------------------------------------------------//
 
-// MimiPenguin - A single stage DNS implant
+// MimiPenguin - A module to retrieve plaintext credentials 
 type MimiPenguin struct {
 	*module.Module
 }
 
-// New - Instantiates a reverse DNS module, empty.
+// New - Instantiates a MimiPenguin module, and parses its metadata 
 func New() *MimiPenguin {
 	mod := &MimiPenguin{&module.Module{}}
 	mod.Path = []string{"post/linux/x64/bash/credentials/MimiPenguin"}
@@ -222,11 +222,11 @@ func (s *MimiPenguin) Run(command string) (result string, err error) {
 }
 ```
 
-We will go through this module, explaining the various things dones and functions called:
+We will go through this module, explaining the various things done and functions called:
 * `s.CheckRequiredOptions()`    - Checks if all required options for the module have a value.
 * `s.GetSession()`              - Finds the session identified by the "Session" option, and returns it found. Here, the module returns an error if no session is found.
 
-* `// Options`                  - You can see, in the 3 lines following this comment, how to access the module's option values
+* `// Options`                  - You can see, in the 3 lines following this comment, how to access the module's option values, or module's properties.
 
 * `s.ModuleEvent("event to push")` - This function is used to send status back to the console. The status is a string, that you can format any way you want.
 
@@ -239,3 +239,80 @@ We will go through this module, explaining the various things dones and function
                                           an error, you will want to `return ""` (no result) and `err`, to notify the module has exited with an error
 
 * `return "Module executed", nil`       - If the module functions goes here, everything went fine and you return a result, and no error.
+
+
+
+---
+## 4) Registering the Module
+
+Now that our our module is ready (though you can skip Part 3 in order to do this part), we have to register it to the C2 Server.
+We now have only one bad news: you need to stop the Server, and recompile it for making the change effective.
+
+Go into the root of your Wiregost repository, and open the `server/module/load/load-modules.go` file:
+
+```go
+package load
+
+// ********************* Adding Modules ****************************//
+
+// Each time a module is added to Wiregost, a line like these below
+// has to be added to the LoadAllModules() function.
+
+// The import path to the module has to be added to the imports as well.
+
+import (
+	// Core
+	. "github.com/maxlandon/wiregost/server/core"
+
+	// Payloads
+	dns "github.com/maxlandon/wiregost/modules/payload/multi/single/reverse_dns"
+	https "github.com/maxlandon/wiregost/modules/payload/multi/single/reverse_https"
+	mtls "github.com/maxlandon/wiregost/modules/payload/multi/single/reverse_mtls"
+	multi "github.com/maxlandon/wiregost/modules/payload/multi/single/reverse_multi_protocol"
+	http_stager "github.com/maxlandon/wiregost/modules/payload/multi/stager/reverse_http"
+	https_stager "github.com/maxlandon/wiregost/modules/payload/multi/stager/reverse_https"
+	tcp_stager "github.com/maxlandon/wiregost/modules/payload/multi/stager/reverse_tcp"
+
+	// Post
+	mimipenguin "github.com/maxlandon/wiregost/modules/post/linux/x64/bash/credentials/MimiPenguin"
+	minidump "github.com/maxlandon/wiregost/modules/post/windows/x64/go/credentials/minidump"
+)
+
+// LoadAllModules - Load all modules in the modules directory.
+func LoadModules() {
+
+	// Payload -------------------------------------------------------------//
+	AddModule("payload/multi/single/reverse_dns", dns.New())
+	AddModule("payload/multi/single/reverse_mtls", mtls.New())
+	AddModule("payload/multi/single/reverse_https", https.New())
+	AddModule("payload/multi/single/reverse_multi_protocol", multi.New())
+	AddModule("payload/multi/stager/reverse_tcp", tcp_stager.New())
+	AddModule("payload/multi/stager/reverse_http", http_stager.New())
+	AddModule("payload/multi/stager/reverse_https", https_stager.New())
+
+	// Post ----------------------------------------------------------------//
+	AddModule("post/windows/x64/go/credentials/minidump", minidump.New())
+	AddModule("post/linux/x64/bash/credentials/MimiPenguin", mimipenguin.New())
+
+	// Exploit -------------------------------------------------------------//
+
+	// Auxiliary -----------------------------------------------------------//
+}
+```
+
+You need to:
+1) Add your package into the imports (try to use an alias).
+2) Add a line with the function `AddModule("type/path/to/your/module/directory", yourmodule.New())`. This will instantiate
+your module and register it to Wiregost.
+3) Recompile the C2 Server
+
+4) Start the console, and your module is now available in the console !
+
+
+
+---
+## 4) Running the Module
+
+Here, we run this MimiPenguin module, although with empty results (my computer is kind of clean):
+
+![MimiPenguin-Run](./.pics/mimipenguin-run.png)
