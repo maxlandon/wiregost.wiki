@@ -157,7 +157,7 @@ var modLog = log.ServerLogger("path/to/module/directory", "module")
 // [ Module Methods ] ------------------------------------------------------------------------//
 
 // Run - Module entrypoint.
-func (s *Post) Run(requestID int32, command string) (result string, err error) {
+func (s *Post) Run(command string) (result string, err error) {
 
 	return "Module executed", nil
 }
