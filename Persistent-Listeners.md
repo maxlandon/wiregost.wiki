@@ -7,7 +7,7 @@ this listener will be saved to the database.
 
 You can notice the green `[P]` for the listener below:
 
-![Persistent-Listener](./.pics/persistent-listener.png)
+![persistent-listener](./.pics/persistent-listener.png)
 
 These listeners will be automatically spawned the next time you will start the C2 Server. However, please
 note that if several listener configs have colliding ports, or if some configs have incorrect IP address settings
