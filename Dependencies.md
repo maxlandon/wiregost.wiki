@@ -9,6 +9,9 @@ you'll need to forward the appropriate TCP ports (e.g. 80, 443, 31337) yourself.
 ## Required Dependencies (All Install Modes)
 
 The only dependency required is `postresql`, needed by the Data Service.
+**WARNING**: Make sure you can access Postgres by typing `psql -U postgres`. If you cannot run this
+command, the Data Service binary will not be able to initialize the Database and will fail to run.
+(This problem arises with default installs of Kali Linux, between others).
 
 #### Debian/Ubuntu:
 ```

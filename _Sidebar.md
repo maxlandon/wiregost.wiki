@@ -53,6 +53,19 @@
 * [**Troubleshooting**](https://github.com/maxlandon/wiregost/wiki/Console-Troubleshooting)
 
 ---
+#### Modules
+* [**Using Modules**](https://github.com/maxlandon/wiregost/wiki/Module-Commands)
+* [**Payload Modules**](https://github.com/maxlandon/wiregost/wiki/Payload-Modules)
+    * [MTLS](https://github.com/maxlandon/wiregost/wiki/MTLS-Payloads)
+    * [HTTP(S)](https://github.com/maxlandon/wiregost/wiki/HTTPS-Payloads)
+    * [DNS](https://github.com/maxlandon/wiregost/wiki/DNS-Payloads)
+    * [Multi-protocol](https://github.com/maxlandon/wiregost/wiki/Multi-Protocol-Payloads)
+    * [Stagers](https://github.com/maxlandon/wiregost/wiki/Stager-Modules)
+    * [Persistent listeners](https://github.com/maxlandon/wiregost/wiki/Persistent-Listeners)
+* [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Post-Modules)
+* [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Auxiliary-Modules)
+
+---
 #### Implants
 * [**Config**](https://github.com/maxlandon/wiregost/wiki/Implant-Config)
 * **Commands**
@@ -66,21 +79,11 @@
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Post-Modules)
 
 ---
-#### Modules
-* [**Using Modules**](https://github.com/maxlandon/wiregost/wiki/Module-Commands)
-* [**Payload Modules**](https://github.com/maxlandon/wiregost/wiki/Payload-Modules)
-    * [MTLS](https://github.com/maxlandon/wiregost/wiki/MTLS-Payloads)
-    * [HTTP(S)](https://github.com/maxlandon/wiregost/wiki/HTTPS-Payloads)
-    * [DNS](https://github.com/maxlandon/wiregost/wiki/DNS-Payloads)
-    * [Multi-protocol](https://github.com/maxlandon/wiregost/wiki/Multi-Protocol-Payloads)
-* [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Post-Modules)
-* [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Auxiliary-Modules)
-
----
 #### Writing Modules
 * [**Modules Overview**](https://github.com/maxlandon/wiregost/wiki/Modules-Overview)
 * [**Payload Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Payload-Modules)
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Post-Modules)
+    * [Session API](https://github.com/maxlandon/wiregost/wiki/Post-Module-Methods)
 * [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Auxiliary-Modules)
 
 ---

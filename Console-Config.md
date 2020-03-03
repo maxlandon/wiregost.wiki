@@ -24,6 +24,13 @@ The console has several elements that can be configured:
 
 No matter which input mode and prompt string is used, the prompt will always be a two-line prompt.
 
+#### Console width:
+If you happen to use Wiregost on a small monitor and that you need 2 consoles side by side, you can set the option
+`wrap` to `small`. This will wrap all prints (tables, modules, jobs, etc) with a smaller width, giving you something
+like the picture below:
+
+![Wiregost-Consoles](./.pics/wiregost-consoles.png)
+
 ---
 ## Available Servers
 
