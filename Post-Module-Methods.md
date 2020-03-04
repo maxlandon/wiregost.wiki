@@ -39,19 +39,23 @@ already integrate m.Event() functions, that will send back status messages to th
 
 ----
 ### File System
-`Upload(src string, path string, timeout time.Duration) (result string, err error)`
 
-`Download(lpath string, rpath string, timeout time.Duration) (result string, err error)`
+```go
+Upload(src string, path string, timeout time.Duration) (result string, err error)
 
-`Remove(path string, timeout time.Duration) (result string, err error)`
+Download(lpath string, rpath string, timeout time.Duration) (result string, err error)
 
-`ChangeDirectory(dir string, timeout time.Duration) (result string, err error)`
+Remove(path string, timeout time.Duration) (result string, err error)
 
-`ListDirectory(path string, timeout time.Duration) (files []*ghostpb.FileInfo, err error)`
+ChangeDirectory(dir string, timeout time.Duration) (result string, err error)
+
+ListDirectory(path string, timeout time.Duration) (files []*ghostpb.FileInfo, err error)
+```
 
 ----
 ### Proc
 
+```go
 `Ps(timeout time.Duration) (procs []*ghostpb.Process, err error)`
 
 `Terminate(pid int, timeout time.Duration) (result string, err error)`
@@ -61,9 +65,12 @@ already integrate m.Event() functions, that will send back status messages to th
 `Migrate(pid int, timeout time.Duration) (result string, err error)`
 
 `ProcDump(pid int, timeout time.Duration) (tmp string, err error)`
+```
 
 ----
 ### Priv
+
+```go
 `RunAs(username, process string, args []string, timeout time.Duration) (result string, err error)`
 
 `Impersonate(username string, timeout time.Duration) (result string, err error)`
@@ -71,9 +78,12 @@ already integrate m.Event() functions, that will send back status messages to th
 `Rev2Self(timeout time.Duration) (result string, err error)`
 
 `GetSystem(process string, timeout time.Duration) (result string, err error)`
+```
 
 ----
 ### Execute
+
+```go
 `Execute(path string, args []string, timeout time.Duration) (result string, err error)`
 
 `ExecuteAssembly(dll, process string, args []string, timeout time.Duration) (result string, err error)`
@@ -85,3 +95,4 @@ already integrate m.Event() functions, that will send back status messages to th
 `SpawnDLL(dll, export, process string, args []string, timeout time.Duration) (result string, err error)`
 
 `InjectMSFPayload(payload, lhost string, lport int, pid int, encoder string, iters int, timeout time.Duration) (result string, err error)`
+```
