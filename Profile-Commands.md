@@ -5,3 +5,5 @@ To see how to parse/generate these profiles, go check [Payload Modules](https://
 You can see your profiles, along with part of their settings, with the `profile` command:
 
 ![Profiles](./.pics/profiles.png)
+
+You delete a profile with the `profiles delete` command (names are completed)
