@@ -36,7 +36,7 @@ Run(string) (string, error)
 ```
 When the client console 'runs' the module, its sends its command to the module. Because payload modules have several commands for
 either spawning listeners or compiling implants, they make use of the `string` parameter for dispatching to the good function.
-While your module must thus have this `Run(command string) (result string, err error)` function, it is obliged to make use of this parameter
+While your module must thus have this `Run(command string) (result string, err error)` function, it is NOT obliged to make use of this parameter.
 We'll see below how to use the return values `string` and `error`, in conjunction with Module Events.
 
 
