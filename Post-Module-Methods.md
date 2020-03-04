@@ -11,20 +11,29 @@ to you code editor.
 First, some general functions are available:
 
 ## General functions
-`func (m *Post) GetSession() (err error)` - This function finds the session with the `m.Options["Session"]` option.
-                                            It returns an error if either the session hasn't the OS/arch required by the
-                                            module, or if the Session name provided does not correspond to a connected implant.
+```go
+func (m *Post) GetSession() (err error)
+``` 
+This function finds the session with the `m.Options["Session"]` option.
+It returns an error if either the session hasn't the OS/arch required by the
+module, or if the Session name provided does not correspond to a connected implant.
 
-`func (m *Module) CheckRequiredOptions() (ok bool, err error)` - Checks that all required options for the Module have a value
+```go
+func (m *Module) CheckRequiredOptions() (ok bool, err error)```
+Checks that all required options for the Module have a value
 
-`func (m *Module) Event(event string)` - Sends an event back to console. Useful to give detailed status of the module when running.
+```go
+func (m *Module) Event(event string)``` 
+Sends an event back to console. Useful to give detailed status of the module when running.
 
-`func (m *Module) Asset(path string) (filePath string, err error)` - You can copy any amount of non-Go source files in your package
-                                                                    directory ([as said here](https://github.com/maxlandon/wiregost/wiki/Writing-Post-Modules)).
-                                                                    When compiling the C2 Server, it will automatically pack all the files.
-                                                                    You can access any of these files, anywhere in you package directory tree, by using this function.
-                                                                    For example, if you have a bash script in `src/mimipenguin.sh`, you can point to it like this:
-                                                                    `m.Asset("src/mimipenguin.sh")`.
+```go
+func (m *Module) Asset(path string) (filePath string, err error)``` 
+You can copy any amount of non-Go source files in your package
+directory ([as said here](https://github.com/maxlandon/wiregost/wiki/Writing-Post-Modules)).
+When compiling the C2 Server, it will automatically pack all the files.
+You can access any of these files, anywhere in you package directory tree, by using this function.
+For example, if you have a bash script in `src/mimipenguin.sh`, you can point to it like this:
+`m.Asset("src/mimipenguin.sh")`.
 
 ----
 ## Post Exploitation Functions
