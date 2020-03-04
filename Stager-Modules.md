@@ -47,7 +47,7 @@ Below is an example of the previously describded process:
 * We give it the Stage config of our shared_library implant, so that it knows which code to handle.
 * We save it as 'metasploitable3_stager.bin'
 
-![generate-tcp-stager](./.pics/generate-stager.png)
+![generate-tcp-stager](./.pics/generate-tcp-stager.png)
 
 
 **6,7) We execute the stager on the target, but we won't see the staging listener serving its payload:**
