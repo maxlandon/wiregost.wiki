@@ -3,7 +3,7 @@ As Wiregost integrates all payloads from Sliver, it thus integrates stager paylo
 
 The process incurred by a stager in Wiregost is the following:
 
-### Preparation (Implant, stager and listeners)
+### Preparation 
 
 #### *Stage*
 1) With a `multi/single/reverse` payload module, an implant is generated in shellcode/shared_library format.
@@ -14,7 +14,7 @@ The process incurred by a stager in Wiregost is the following:
 4) A stager is generated with the MSFvenom utility, with a lhost/lport address and a protocol (tcp/http/https).
 5) A staging listener, holding the implant generated in 1) in the form of bytes, is listening for incoming connections
 
-#### Execution
+### Execution
 6) The stager code is executed on a target, and connects back to the staging listener.
 7) The staging listener sends its implant as bytes.
 8) The stager executes these bytes, thus instantiating a new Ghost implant.
@@ -38,7 +38,9 @@ Below is an example of the previously describded process:
 
 ![generate-stager](./.pics/generate-stager.png)
 
-5) We start a listener associated to the stager, and we tell it to serve the HTTP implant generated in 1). We print the job:
+5) We start a listener associated to the stager `lhost:lport`, and we tell it to serve the HTTP implant generated in 1). Implant names that
+are in the correct format (shared_library/shellcode) are autocompleted, so if no name is propsed, it means no implants are in the good format.
+We print the job:
 
 ![job-tcp-stager](./.pics/job-tcp-stager.png)
 

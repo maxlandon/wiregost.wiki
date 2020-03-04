@@ -68,7 +68,7 @@ and usage !
     * [Stagers](https://github.com/maxlandon/wiregost/wiki/Stager-Modules)
     * [Persistent listeners](https://github.com/maxlandon/wiregost/wiki/Persistent-Listeners)
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Post-Modules)
-* [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Auxiliary-Modules)
+<!-- * [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Auxiliary-Modules) -->
 
 ----
 ### Implants
@@ -89,7 +89,7 @@ and usage !
 * [**Payload Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Payload-Modules)
 * [**Post Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Post-Modules)
     * [Session API](https://github.com/maxlandon/wiregost/wiki/Post-Module-Methods)
-* [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Auxiliary-Modules)
+<!-- * [**Auxiliary Modules**](https://github.com/maxlandon/wiregost/wiki/Writing-Auxiliary-Modules) -->
 
 ----
 ### Configuration

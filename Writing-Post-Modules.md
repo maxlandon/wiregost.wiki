@@ -106,12 +106,12 @@ import (
 
 // Post - A Post Module (Change "Post")
 type Post struct {
-	*module.Module
+	*module.Post
 }
 
 // New - Instantiates a Post Module, loading its metadata
 func New() *Post {
-	mod := &Post{&module.Module{}}
+	mod := &Post{module.NewPost()}
 	mod.Path = []string{"post", "path/to/module/directory"}
 	return mod
 }
@@ -130,7 +130,7 @@ func (s *Post) Run(command string) (result string, err error) {
 
 * `package main`        - Replace `main` with the name of you package (incidentally, the name of the package directory)
 * `type Post struct`    - Replace `Post` with the name you wish, preferably the same as the module name in the metadata file. Replace all occurences of `Post`
-                          with this name.
+                          with this name. Don't touch the embedded `*module.Post`: this will make your module inherit a lot of needed functionality.
 * `mod.Path = []string{"post", "path/to/module/directory"}` - Keep the `"post"` and replace `"path/to/module/directory"` with the path to your module package.
                                                              (the same as your module path in the metadata file)
 * `var modLog`          - Replace the path with the same module path, for optimal logging of the module.
@@ -164,12 +164,12 @@ import (
 
 // MimiPenguin - A module to retrieve plaintext credentials 
 type MimiPenguin struct {
-	*module.Module
+	*module.Post
 }
 
 // New - Instantiates a MimiPenguin module, and parses its metadata 
 func New() *MimiPenguin {
-	mod := &MimiPenguin{&module.Module{}}
+	mod := &MimiPenguin{module.NewPost()}
 	mod.Path = []string{"post/linux/x64/bash/credentials/MimiPenguin"}
 	return mod
 }

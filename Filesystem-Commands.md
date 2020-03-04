@@ -1,11 +1,11 @@
 
 The implant has obviously some commands for using/managing the target's file system:
 
-Changing the implant's current working directory:
+Changing the implant's current working directory (filesystem autocompletion):
 
 ![Agent-Cd](./.pics/agent-cd.png)
 
-Listing files in a directory, and then moving it one of these subdirs:
+Listing files in a directory, and then moving it one of these subdirs (filesystem autocompletion):
 
 ![ls-and-cd](./.pics/ls-and-cd.png)
 

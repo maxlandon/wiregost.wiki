@@ -1,6 +1,7 @@
 
 
-### Setting persistent listeners
+----
+## Setting persistent listeners
 
 All Payload Modules have a `Persist` option (in the Listener options). If set to true, the config for
 this listener will be saved to the database.
@@ -16,7 +17,8 @@ note that if several listener configs have colliding ports, or if some configs h
 Consequently, it is not wise to accumulate persistent listeners, especially for the reason below.
 
 
-### Deleting persistent listeners
+----
+## Deleting persistent listeners
 
 When you use the `kill` command on a job that happens to be a persistent listener, the configuration will be erased
 from the list of persistent listeners.

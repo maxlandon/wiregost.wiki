@@ -39,6 +39,16 @@ You can access any of these files, anywhere in you package directory tree, by us
 For example, if you have a bash script in `src/mimipenguin.sh`, you can point to it like this:
 `m.Asset("src/mimipenguin.sh")`.
 
+
+----
+## The Session object
+
+Once you have called the `GetSession()` method in your module, you have now access to the module's `Session`
+object.
+Thus you have access to all variables stored in it: username, hostname, remote address, PID, UID, and some others.
+
+In order to use these values, just do `m.Session.Username`, or `m.Session.ID`, or m.Session.RemoteAddress`, etc...`
+
 ----
 ## Post Exploitation Functions
 All post-exploitation functions are listed below, by category. 
