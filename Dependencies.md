@@ -9,6 +9,7 @@ you'll need to forward the appropriate TCP ports (e.g. 80, 443, 31337) yourself.
 ## Required Dependencies (All Install Modes)
 
 The only dependency required is `postresql`, needed by the Data Service.
+
 **WARNING**: Make sure you can access Postgres by typing `psql -U postgres`. If you cannot run this
 command, the Data Service binary will not be able to initialize the Database and will fail to run.
 (This problem arises with default installs of Kali Linux, between others).
@@ -44,6 +45,7 @@ Create database:
 initdb /usr/local/var/postgres
 ```
 
+----
 ## Required Dependencies (Compile from Source)
 
 You'll want to compile from a MacOS or Linux machine, compiling from native Windows 
@@ -73,6 +75,7 @@ to use WSL to cross-compile a native Windows binary `make static-windows`
 and copy it to your Windows file system (i.e. `/mnt/c/Users/foo/Desktop`) 
 and run it using a terminal that supports ANSI sequences such as the 
 [Windows Terminal](https://github.com/microsoft/terminal).
+
 
 ---
 ## Strongly Recommended Optional Dependencies 
