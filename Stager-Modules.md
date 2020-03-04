@@ -42,15 +42,14 @@ Below is an example of the previously describded process:
 
 ![tcp-stager-listener](./.pics/tcp-stager-listener.png)
 
-**5) A stager is generated (using the msfvenom program, and given the module's options), and we print the ouput to the console:**
+**5) A stager is generated (using the msfvenom program, and given the module's options), and we save the output to a file:**
 * We set the Arch, LHost and LPost for the stager to callback
 * We give it the Stage config of our shared_library implant, so that it knows which code to handle.
-* We save it as 'metasploitable3_stager.bin'
+* We save it as 'metasploitable3_stager.bin', and use this transform code in a script.
 
 ![generate-tcp-stager](./.pics/generate-tcp-stager.png)
 
-
-**6,7) We execute the stager on the target, but we won't see the staging listener serving its payload:**
+*6,7) We execute the stager srcipt on the target, but we won't see the staging listener serving its payload...*
 
 **8,9) The stager executes the bytes it just received, and thus instantiates a new implant session, which connects back to its listener started in 1):**
 
