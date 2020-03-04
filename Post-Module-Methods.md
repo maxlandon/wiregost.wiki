@@ -56,43 +56,43 @@ ListDirectory(path string, timeout time.Duration) (files []*ghostpb.FileInfo, er
 ### Proc
 
 ```go
-`Ps(timeout time.Duration) (procs []*ghostpb.Process, err error)`
+Ps(timeout time.Duration) (procs []*ghostpb.Process, err error) 
 
-`Terminate(pid int, timeout time.Duration) (result string, err error)`
+Terminate(pid int, timeout time.Duration) (result string, err error) 
 
-`GetPIDByName(name string, timeout time.Duration) (pid int, err error)`
+GetPIDByName(name string, timeout time.Duration) (pid int, err error) 
 
-`Migrate(pid int, timeout time.Duration) (result string, err error)`
+Migrate(pid int, timeout time.Duration) (result string, err error) 
 
-`ProcDump(pid int, timeout time.Duration) (tmp string, err error)`
+ProcDump(pid int, timeout time.Duration) (tmp string, err error) 
 ```
 
 ----
 ### Priv
 
 ```go
-`RunAs(username, process string, args []string, timeout time.Duration) (result string, err error)`
+RunAs(username, process string, args []string, timeout time.Duration) (result string, err error) 
 
-`Impersonate(username string, timeout time.Duration) (result string, err error)`
+Impersonate(username string, timeout time.Duration) (result string, err error) 
 
-`Rev2Self(timeout time.Duration) (result string, err error)`
+Rev2Self(timeout time.Duration) (result string, err error) 
 
-`GetSystem(process string, timeout time.Duration) (result string, err error)`
+GetSystem(process string, timeout time.Duration) (result string, err error) 
 ```
 
 ----
 ### Execute
 
 ```go
-`Execute(path string, args []string, timeout time.Duration) (result string, err error)`
+Execute(path string, args []string, timeout time.Duration) (result string, err error) 
 
-`ExecuteAssembly(dll, process string, args []string, timeout time.Duration) (result string, err error)`
+ExecuteAssembly(dll, process string, args []string, timeout time.Duration) (result string, err error) 
 
-`ExecuteShellcode(shellcodePath string, pid int, rwxPages bool, timeout time.Duration) (result string, err error)`
+ExecuteShellcode(shellcodePath string, pid int, rwxPages bool, timeout time.Duration) (result string, err error) 
 
-`SideloadDLL(dll, entryPoint, process string, args []string, timeout time.Duration) (result string, err error)`
+SideloadDLL(dll, entryPoint, process string, args []string, timeout time.Duration) (result string, err error) 
 
-`SpawnDLL(dll, export, process string, args []string, timeout time.Duration) (result string, err error)`
+SpawnDLL(dll, export, process string, args []string, timeout time.Duration) (result string, err error) 
 
-`InjectMSFPayload(payload, lhost string, lport int, pid int, encoder string, iters int, timeout time.Duration) (result string, err error)`
+InjectMSFPayload(payload, lhost string, lport int, pid int, encoder string, iters int, timeout time.Duration) (result string, err error) 
 ```
