@@ -197,31 +197,31 @@ func (s *MimiPenguin) Run(command string) (result string, err error) {
 	timeout := time.Second * 30
 
 	// Upload MimiPenguin script on target
-	s.ModuleEvent(fmt.Sprintf("Uploading MimiPenguin bash script in %s ...", s.Options["TempDirectory"].Value))
+	s.Event(fmt.Sprintf("Uploading MimiPenguin bash script in %s ...", s.Options["TempDirectory"].Value))
 	result, err = s.Upload(src, rpath, timeout)
 	if err != nil {
 		return "", err
 	} else {
-		s.ModuleEvent(result)
+		s.Event(result)
 	}
 
 	// Execute Script
-	s.ModuleEvent("Running script ...")
+	s.Event("Running script ...")
 	time.Sleep(time.Millisecond * 500)
 	result, err = s.Execute(rpath, []string{}, timeout)
 	if err != nil {
 		return "", err
 	} else {
-		s.ModuleEvent(result)
+		s.Event(result)
 	}
 
 	// Delete script
-	s.ModuleEvent("Deleting script ...")
+	s.Event("Deleting script ...")
 	result, err = s.Remove(rpath, timeout)
 	if err != nil {
 		return "", err
 	} else {
-		s.ModuleEvent(result)
+		s.Event(result)
 	}
 
 	return "Module executed", nil
@@ -235,7 +235,7 @@ We will go through this module, explaining the various things done and functions
 * `// Options`                  - You can see, in the 3 lines following this comment, how to access the module's option values, or module's properties.
 
 * `s.Asset("src/mimipenguin.sh")`   - The Asset() method allows you to retrieve any files contained in your module package directory (previously packed with packr, then unpacked)
-* `s.ModuleEvent("event to push")`  - This function is used to send status back to the console. The status is a string, that you can format any way you want.
+* `s.Event("event to push")`        - This function is used to send status back to the console. The status is a string, that you can format any way you want.
 
 * `result, err = s.Upload(src, rpath, timeout)` - This method is defined in the base Module type, like all other methods that interact with the session. In this case, 
                                                   `Upload()` will upload a file (the mimipenguin.sh script) to the session's target.
