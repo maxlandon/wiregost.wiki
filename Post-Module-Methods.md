@@ -47,7 +47,7 @@ Once you have called the `GetSession()` method in your module, you have now acce
 object.
 Thus you have access to all variables stored in it: username, hostname, remote address, PID, UID, and some others.
 
-In order to use these values, just do `m.Session.Username`, or `m.Session.ID`, or m.Session.RemoteAddress`, etc...`
+In order to use these values, just do `m.Session.Username`, or `m.Session.ID`, or `m.Session.RemoteAddress`, etc...
 
 ----
 ## Post Exploitation Functions
