@@ -192,7 +192,7 @@ func (s *MimiPenguin) Run(command string) (result string, err error) {
 	}
 
 	// Options
-	src := filepath.Join(assets.GetModulesDir(), strings.Join(s.Path, "/"), "src/mimipenguin.sh")
+	src := s.Asset("src/mimipenguin.sh")
 	rpath := filepath.Join(s.Options["TempDirectory"].Value, "mimipenguin.sh")
 	timeout := time.Second * 30
 
@@ -234,7 +234,8 @@ We will go through this module, explaining the various things done and functions
 
 * `// Options`                  - You can see, in the 3 lines following this comment, how to access the module's option values, or module's properties.
 
-* `s.ModuleEvent("event to push")` - This function is used to send status back to the console. The status is a string, that you can format any way you want.
+* s.Asset("src/mimipenguin.sh")     - The Asset() method allows you to retrieve any files contained in your module package directory (previously packed with packr, then unpacked)
+* `s.ModuleEvent("event to push")`  - This function is used to send status back to the console. The status is a string, that you can format any way you want.
 
 * `result, err = s.Upload(src, rpath, timeout)` - This method is defined in the base Module type, like all other methods that interact with the session. In this case, 
                                                   `Upload()` will upload a file (the mimipenguin.sh script) to the session's target.
